@@ -2,6 +2,41 @@
 
 <!-- version list -->
 
+## v0.4.2 (2026-12-20)
+
+### Bug Fixes
+
+- **deps**: Release updated Python dependencies
+  ([#26](https://github.com/donbowman/pytest-pglite/pull/26),
+  [`a06ebf6`](https://github.com/donbowman/pytest-pglite/commit/a06ebf6be4b1d44c48275d3a1889adf246594dca))
+
+### Build System
+
+- **deps**: Bump pydantic-settings from 2.15.0 to 2.16.1
+  ([#20](https://github.com/donbowman/pytest-pglite/pull/20),
+  [`931e2c3`](https://github.com/donbowman/pytest-pglite/commit/931e2c37b3d75ab3410ad69f436084e54dba425e))
+
+- **deps**: Update all Python dependencies
+  ([#25](https://github.com/donbowman/pytest-pglite/pull/25),
+  [`caa065b`](https://github.com/donbowman/pytest-pglite/commit/caa065bc84226f79be00d7f35ba6b43458d48607))
+
+- **deps-dev**: Bump alembic from 1.20.0 to 1.20.1
+  ([#21](https://github.com/donbowman/pytest-pglite/pull/21),
+  [`de76794`](https://github.com/donbowman/pytest-pglite/commit/de767946c1a662904a65cd85d8c6f225e142eb91))
+
+- **deps-dev**: Bump asyncpg from 0.31.0 to 0.32.0
+  ([#22](https://github.com/donbowman/pytest-pglite/pull/22),
+  [`23e5203`](https://github.com/donbowman/pytest-pglite/commit/23e5203bef22772545c0fc7d50685bf65b9497ff))
+
+- **deps-dev**: Bump black from 26.10.0 to 26.10.1
+  ([#23](https://github.com/donbowman/pytest-pglite/pull/23),
+  [`fb38380`](https://github.com/donbowman/pytest-pglite/commit/fb383802ee5ac163eadf101d1311a0e81b114850))
+
+- **deps-dev**: Bump fastapi from 0.161.1 to 0.162.0
+  ([#24](https://github.com/donbowman/pytest-pglite/pull/24),
+  [`55d6ed1`](https://github.com/donbowman/pytest-pglite/commit/55d6ed1e69619d3ca5a54b8a1b3da437f3294a7e))
+
+
 ## v0.4.1 (2026-10-26)
 
 ### Bug Fixes
