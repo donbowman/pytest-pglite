@@ -374,14 +374,14 @@ testing = ["hatch", "pre-commit", "pytest", "tox"]
 
 [[package]]
 name = "fastapi"
-version = "0.168.3"
+version = "0.168.5"
 description = "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
 optional = false
 python-versions = ">=3.11"
 groups = ["main", "dev"]
 files = [
-    {file = "fastapi-0.168.3-py3-none-any.whl", hash = "sha256:8e53f25ff06f116f30b2478938bce798b8456b2c0ae0d3ef91939ae423226fcb"},
-    {file = "fastapi-0.168.3.tar.gz", hash = "sha256:cf94ae7ed632d1aefcd67c57367eef87550e553be913298775648f731fcc6c02"},
+    {file = "fastapi-0.168.5-py3-none-any.whl", hash = "sha256:2abdef5085a70245d5e87ba742ef791abf14417879a9cd4471192712b967df64"},
+    {file = "fastapi-0.168.5.tar.gz", hash = "sha256:7d3b4f4377ac398b9e5ccb4bce7aa51f59151b871c6589cb09d5f6ec13e49706"},
 ]
 markers = {main = "extra == \"examples\""}
 
@@ -505,7 +505,7 @@ files = [
     {file = "greenlet-3.5.6-cp315-cp315t-win_arm64.whl", hash = "sha256:f9fe868463ec7e1363733af77e38a5fda3e9b63940337048c945d69e0c80ff24"},
     {file = "greenlet-3.5.6.tar.gz", hash = "sha256:8e67c43bdfc88d5fee6db0d3e40175b362fc95fb85f0412d233b9b203c53a575"},
 ]
-markers = {main = "extra == \"sqlalchemy\" or extra == \"examples\""}
+markers = {main = "extra == \"examples\" or extra == \"sqlalchemy\""}
 
 [package.extras]
 docs = ["Sphinx", "furo"]
@@ -1669,7 +1669,7 @@ files = [
     {file = "sqlalchemy-2.1.10-py3-none-any.whl", hash = "sha256:36e0fa81c6913ea27d3d7785a9ee93e3d136563cb70b24b87286de3cd37cf12c"},
     {file = "sqlalchemy-2.1.10.tar.gz", hash = "sha256:fea5643722303be9cd9a9bb18924fb451046522d3a83d9b1dea118411575b182"},
 ]
-markers = {main = "extra == \"sqlalchemy\" or extra == \"examples\""}
+markers = {main = "extra == \"examples\" or extra == \"sqlalchemy\""}
 
 [package.dependencies]
 greenlet = {version = ">=1", optional = true, markers = "extra == \"asyncio\""}
@@ -1832,4 +1832,4 @@ sqlalchemy = ["sqlalchemy"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14"
-content-hash = "72f2a74c3e6155ccf6a4f71d88305589e8afd7f452858ab06d78ef7295cbd08d"
+content-hash = "90fa830ebb1d563787e6bf8a80e9ad38d03d7f7f567937d21fa66a061561dc8c"
