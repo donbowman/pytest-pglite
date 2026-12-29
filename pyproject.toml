@@ -62,7 +62,7 @@ include = [
 ]
 
 [tool.poetry.group.dev.dependencies]
-psycopg = { version = ">=3.3.10,<4", extras = ["binary"] }
+psycopg = { version = ">=3.3.11,<4", extras = ["binary"] }
 asyncpg = ">=0.32.0,<1"
 sqlalchemy = { version = ">=2.1.10,<3", extras = ["asyncio"] }
 fastapi = ">=0.168.3,<1"
